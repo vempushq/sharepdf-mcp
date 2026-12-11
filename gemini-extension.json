@@ -1,0 +1,14 @@
+{
+  "name": "sharepdf",
+  "version": "1.0.0",
+  "description": "Share PDF, Word and PowerPoint files as tracked links and see who read them.",
+  "mcpServers": {
+    "sharepdf": {
+      "httpUrl": "https://sharepdf.app/mcp",
+      "oauth": {
+        "enabled": true
+      }
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

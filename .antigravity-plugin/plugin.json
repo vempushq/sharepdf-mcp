@@ -1,0 +1,20 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "sharepdf",
+  "displayName": "SharePDF",
+  "version": "1.0.0",
+  "description": "Share PDF, Word and PowerPoint files as tracked links with email gates, passwords and expiry dates, and see who read each page.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Share https://example.com/proposal.pdf and ask for an email before people can read it",
+    "Which of my documents were read this week, and by how many people?",
+    "Make the Q3 report link expire at the end of the month and turn off downloads"
+  ],
+  "author": {
+    "name": "SharePDF",
+    "url": "https://sharepdf.app"
+  },
+  "homepage": "https://sharepdf.app/features/pdf-mcp-server",
+  "repository": "https://github.com/vempushq/sharepdf-mcp",
+  "keywords": ["pdf", "document-sharing", "document-analytics", "lead-capture", "sharepdf"]
+}
