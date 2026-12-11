@@ -2,9 +2,9 @@
 
 Share PDF, Word and PowerPoint files from your AI assistant as tracked links, and see who read them.
 
-[SharePDF](https://sharepdf.app) turns documents into share links with email gates, passwords, expiry dates and page-by-page analytics. The SharePDF MCP server lets Claude, ChatGPT, GitHub Copilot in VS Code, Cursor and other MCP clients do this for you in plain words.
+[SharePDF](https://sharepdf.app) turns documents into share links with email gates, passwords, expiry dates and page-by-page analytics. The SharePDF MCP server lets Claude, ChatGPT, Gemini CLI, Antigravity, GitHub Copilot in VS Code, Cursor and other MCP clients do this for you in plain words.
 
-This is a hosted remote server. There is nothing to install or run, and this repository holds no server code. It is the public home of the listing, with setup steps for each assistant.
+This is a hosted remote server. There is nothing to run, and this repository holds no server code. It is the public home of the listing, with setup steps for each assistant, and it doubles as the Gemini CLI extension and the Antigravity plugin.
 
 - **Server URL:** `https://sharepdf.app/mcp` (Streamable HTTP)
 - **Sign-in:** OAuth 2.1 (dynamic client registration and PKCE), or a SharePDF API key sent as a bearer token
@@ -35,7 +35,7 @@ There is no tool that deletes documents or leads. Deleting is only possible in t
 
 ## Setup
 
-Assistants that support OAuth (Claude and ChatGPT) sign in to SharePDF, with no key needed. For the others, create an API key in SharePDF under **Settings → API & connections** and use it where the examples say `YOUR_API_KEY`. Keep the key out of shared repositories.
+Assistants that support OAuth (Claude, ChatGPT, Gemini CLI and Antigravity) sign in to SharePDF, with no key needed. For the others, create an API key in SharePDF under **Settings → API & connections** and use it where the examples say `YOUR_API_KEY`. Keep the key out of shared repositories.
 
 ### GitHub Copilot in VS Code
 
@@ -117,7 +117,15 @@ claude mcp add --transport http sharepdf https://sharepdf.app/mcp \
 
 ### Gemini CLI
 
-`~/.gemini/settings.json`:
+Install the extension:
+
+```sh
+gemini extensions install https://github.com/vempushq/sharepdf-mcp
+```
+
+Then run `/mcp auth sharepdf` in Gemini CLI, sign in to SharePDF and click **Allow**. Signing in needs a browser on the same machine.
+
+On a machine without a browser, use an API key in `~/.gemini/settings.json` instead:
 
 ```json
 {
@@ -129,6 +137,28 @@ claude mcp add --transport http sharepdf https://sharepdf.app/mcp \
   }
 }
 ```
+
+### Antigravity
+
+Install the plugin from the Antigravity CLI:
+
+```sh
+agy plugin install https://github.com/vempushq/sharepdf-mcp
+```
+
+Or add the server to `~/.gemini/config/mcp_config.json`:
+
+```json
+{
+  "mcpServers": {
+    "sharepdf": {
+      "serverUrl": "https://sharepdf.app/mcp"
+    }
+  }
+}
+```
+
+Antigravity opens SharePDF in your browser the first time it connects. Sign in and click **Allow**.
 
 ### Codex
 
