@@ -1,8 +1,8 @@
 # SharePDF MCP server
 
-Share PDF, Word and PowerPoint files from your AI assistant as tracked links, and see who read them.
+Share PDF, Word and PowerPoint files from your AI assistant as tracked links, create invoices, quotes and proposals, and see who read them.
 
-[SharePDF](https://sharepdf.app) turns documents into share links with email gates, passwords, expiry dates and page-by-page analytics. The SharePDF MCP server lets Claude, ChatGPT, Gemini CLI, Antigravity, GitHub Copilot in VS Code, Cursor and other MCP clients do this for you in plain words.
+[SharePDF](https://sharepdf.app) turns documents into share links with email gates, passwords, expiry dates and page-by-page analytics. The SharePDF MCP server lets Claude, ChatGPT, Gemini CLI, Antigravity, GitHub Copilot in VS Code, Cursor and other MCP clients do this for you in plain words, and can write new documents such as invoices straight into a tracked link.
 
 This is a hosted remote server. There is nothing to run, and this repository holds no server code. It is the public home of the listing, with setup steps for each assistant, and it doubles as the Gemini CLI extension and the Antigravity plugin.
 
@@ -17,12 +17,14 @@ This is a hosted remote server. There is nothing to run, and this repository hol
 - "Which of my documents were read this week, and by how many people?"
 - "Who left their email on the pitch deck, and which pages did readers spend the most time on?"
 - "Make the Q3 report link expire at the end of the month and turn off downloads."
+- "Make an invoice for Acme Inc. for 12 hours of design at $90 an hour, due in 14 days, and send me the link."
 
 ## Tools
 
 | Tool | What it does |
 | --- | --- |
 | `share_document` | Share a PDF, Word or PowerPoint file from a URL or your computer and get the link back. |
+| `create_document` | Write an invoice, quote, proposal or report in the chat and get it back as a tracked PDF link, with your saved business details filled in. |
 | `start_upload` | Upload a file from your computer before it is shared. |
 | `list_documents` | List your documents with views, page counts and when each was last read. |
 | `get_document` | Look up one document and its current settings. |
