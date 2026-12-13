@@ -1,6 +1,6 @@
 # SharePDF MCP server
 
-Share PDF, Word and PowerPoint files from your AI assistant as tracked links, create invoices, quotes and proposals, and see who read them.
+Share PDF, Word and PowerPoint files from your AI assistant as tracked links, create new PDFs and see who read them.
 
 [SharePDF](https://sharepdf.app) turns documents into share links with email gates, passwords, expiry dates and page-by-page analytics. The SharePDF MCP server lets Claude, ChatGPT, Gemini CLI, Antigravity, GitHub Copilot in VS Code, Cursor and other MCP clients do this for you in plain words, and can write new documents such as invoices straight into a tracked link.
 
