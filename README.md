@@ -37,7 +37,7 @@ There is no tool that deletes documents or leads. Deleting is only possible in t
 
 ## Setup
 
-Assistants that support OAuth (Claude, ChatGPT, Gemini CLI and Antigravity) sign in to SharePDF, with no key needed. For the others, create an API key in SharePDF under **Settings → API & connections** and use it where the examples say `YOUR_API_KEY`. Keep the key out of shared repositories.
+Assistants that support OAuth (Claude, ChatGPT, Gemini CLI, Antigravity and OpenCode) sign in to SharePDF, with no key needed. For the others, create an API key in SharePDF under **Settings → API & connections** and use it where the examples say `YOUR_API_KEY`. Keep the key out of shared repositories.
 
 ### GitHub Copilot in VS Code
 
@@ -173,6 +173,15 @@ bearer_token_env_var = "SHAREPDF_API_KEY"
 ```
 
 Then `export SHAREPDF_API_KEY=YOUR_API_KEY` in the shell you start Codex from.
+
+### OpenCode
+
+```sh
+opencode mcp add sharepdf --url https://sharepdf.app/mcp
+opencode mcp auth sharepdf
+```
+
+Sign in to SharePDF in your browser and click **Allow**. Add `--global` to the first command to use SharePDF in every project.
 
 ## Limits
 
